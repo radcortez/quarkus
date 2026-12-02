@@ -434,9 +434,7 @@ public class DevServicesDatasourceProcessor {
 
     private void setDataSourceProperties(Map<String, String> propertiesMap, String dbName, String propertyKeyRadical,
             String value) {
-        for (String key : DataSourceUtil.dataSourcePropertyKeys(dbName, propertyKeyRadical)) {
-            propertiesMap.put(key, value);
-        }
+        propertiesMap.put(DataSourceUtil.dataSourcePropertyKey(dbName, propertyKeyRadical), value);
     }
 
 }
